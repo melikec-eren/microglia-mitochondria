@@ -3,7 +3,8 @@
 What programmes the mitochondria of microglia: cell identity, time of day, or disease?
 
 **Status:** both questions have been taken end to end. Identity gave a negative result,
-reported in part one. Time of day gave a positive one, reported in part two.
+reported in part one. Time of day gave a positive one, reported in part two, and it is
+tested against two independent atlases in part three.
 
 ## Contents
 
@@ -139,30 +140,6 @@ clustering.
 
 ---
 
-## Method
-
-Counts were converted to counts per million, log2 transformed and filtered to genes
-measured in a quarter of samples or more. Pathways come from MitoCarta 3.0 (mouse).
-Part one used competitive gene-set tests (Mann-Whitney U against all other measured genes,
-Benjamini-Hochberg across pathways) and sample-level scores built from per-gene z-scores.
-Part two used a 24 hour cosinor fitted by least squares, tested against an intercept-only
-model with a nested F test, corrected by Benjamini-Hochberg across genes. Phase clustering
-was measured by the mean resultant length and tested both against uniformity (Rayleigh)
-and against size-matched random gene sets drawn from the same pool. Public data only; no
-raw files are stored in this repository.
-
-## Public data
-
-- Sall1 enhancer knockout and Smad4 conditional knockout microglia: GEO
-  [GSE226092](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226092) and
-  [GSE226091](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226091)
-- Sall1 conditional knockout microglia: ArrayExpress
-  [E-MTAB-5077](https://www.ebi.ac.uk/gxa/experiments/E-MTAB-5077), via the EBI Expression Atlas
-- Glial circadian atlas: GEO
-  [GSE261698](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261698)
-- MitoCarta 3.0, Broad Institute
----
-
 ## Part three: does it hold outside this dataset?
 
 The finding above rests on one experiment from one laboratory. Two independent circadian
@@ -204,6 +181,36 @@ the day across mammalian tissues. This holds in two independent datasets, two sp
 two measurement platforms. It is present in isolated microglia and astrocytes and is lost in
 mixed brain tissue, where cell types of differing phase cancel one another. The hour of the
 window varies between tissues and does not sit at a fixed distance from the clock output.
+
+---
+
+## Method
+
+Counts were converted to counts per million, log2 transformed and filtered to genes
+measured in a quarter of samples or more. Pathways come from MitoCarta 3.0 (mouse).
+Part one used competitive gene-set tests (Mann-Whitney U against all other measured genes,
+Benjamini-Hochberg across pathways) and sample-level scores built from per-gene z-scores.
+Parts two and three used a 24 hour cosinor fitted by least squares, tested against an
+intercept-only model with a nested F test, corrected by Benjamini-Hochberg across genes.
+Phase clustering was measured by the mean resultant length and tested both against
+uniformity (Rayleigh) and against size-matched random gene sets drawn from the same pool.
+Cross-group phase comparisons were paired gene by gene. Public data only; no raw files are
+stored in this repository.
+
+## Public data
+
+- Sall1 enhancer knockout and Smad4 conditional knockout microglia: GEO
+  [GSE226092](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226092) and
+  [GSE226091](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226091)
+- Sall1 conditional knockout microglia: ArrayExpress
+  [E-MTAB-5077](https://www.ebi.ac.uk/gxa/experiments/E-MTAB-5077), via the EBI Expression Atlas
+- Glial circadian atlas: GEO
+  [GSE261698](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261698)
+- Twelve-organ mouse circadian atlas: GEO
+  [GSE54650](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54650)
+- Baboon diurnal transcriptome atlas: GEO
+  [GSE98965](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98965)
+- MitoCarta 3.0, Broad Institute
 
 ## Author
 
