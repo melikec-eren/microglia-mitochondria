@@ -120,3 +120,48 @@ a statement about power, not about ageing.
 **Where the rhythm is written.** Among respiratory chain subunits in microglia, the 62
 nuclear encoded genes peak at 14.6 hours and the 13 encoded by mitochondrial DNA at 16.8
 hours. The thirteen are transcribed as polycistrons and are therefore not independent
+observations, so their tight clustering is partly structural; what the comparison does
+show is that the mitochondrial genome's own transcripts are also rhythmic.
+
+**Conclusion.** In microglia and in astrocytes, respiratory chain transcripts rise and
+fall together within a narrow window of the day, peaking about three hours ahead of
+*Dbp*. The pattern survives a within-batch control, is specific to OXPHOS rather than to
+MitoCarta as a whole, and is not disrupted in APP/PS1.
+
+**Limitations.** One dataset, one laboratory. Batch and time of day cannot be fully
+separated in this design, and the genome-wide figure of 25 per cent rhythmic genes is
+probably inflated by it; the enrichment and phase clustering tests are ratios and are far
+less affected. Cross-group phase comparisons were done pairwise after unpaired circular
+means proved misleading twice. The published analysis of this dataset reports rhythm
+reprogramming under amyloid pathology using different methods; nothing here contradicts
+that, and the negative result above applies only to the narrow question of OXPHOS phase
+clustering.
+
+---
+
+## Method
+
+Counts were converted to counts per million, log2 transformed and filtered to genes
+measured in a quarter of samples or more. Pathways come from MitoCarta 3.0 (mouse).
+Part one used competitive gene-set tests (Mann-Whitney U against all other measured genes,
+Benjamini-Hochberg across pathways) and sample-level scores built from per-gene z-scores.
+Part two used a 24 hour cosinor fitted by least squares, tested against an intercept-only
+model with a nested F test, corrected by Benjamini-Hochberg across genes. Phase clustering
+was measured by the mean resultant length and tested both against uniformity (Rayleigh)
+and against size-matched random gene sets drawn from the same pool. Public data only; no
+raw files are stored in this repository.
+
+## Public data
+
+- Sall1 enhancer knockout and Smad4 conditional knockout microglia: GEO
+  [GSE226092](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226092) and
+  [GSE226091](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226091)
+- Sall1 conditional knockout microglia: ArrayExpress
+  [E-MTAB-5077](https://www.ebi.ac.uk/gxa/experiments/E-MTAB-5077), via the EBI Expression Atlas
+- Glial circadian atlas: GEO
+  [GSE261698](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261698)
+- MitoCarta 3.0, Broad Institute
+
+## Author
+
+Melike Cansel Eren, ORCID [0000-0001-8629-6145](https://orcid.org/0000-0001-8629-6145)
