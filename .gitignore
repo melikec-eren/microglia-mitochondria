@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files are not stored in this repository
+*.gz
+*.tsv
+*.txt
+*.xlsx
+*.csv
+*.gmx
+sample_data/
+
+# Operating system
+.DS_Store
+Thumbs.db
