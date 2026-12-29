@@ -184,7 +184,6 @@ window varies between tissues and does not sit at a fixed distance from the cloc
 
 ---
 
-## Method
 ## Part four: does the niche set the mitochondrial budget?
 
 Part one asked whether losing microglial identity changes the mitochondria, and found that
@@ -239,6 +238,7 @@ pipeline and are not three independent observations. All scores are relative wit
 and say nothing about mitochondrial mass.
 
 ---
+## Method
 
 Counts were converted to counts per million, log2 transformed and filtered to genes
 measured in a quarter of samples or more. Pathways come from MitoCarta 3.0 (mouse).
@@ -248,7 +248,7 @@ Parts two and three used a 24 hour cosinor fitted by least squares, tested again
 intercept-only model with a nested F test, corrected by Benjamini-Hochberg across genes.
 Phase clustering was measured by the mean resultant length and tested both against
 uniformity (Rayleigh) and against size-matched random gene sets drawn from the same pool.
-Cross-group phase comparisons were paired gene by gene. Public data only; no raw files are
+Cross-group phase comparisons were paired gene by gene.Part four scored each pathway against the rest of MitoCarta with its own genes excluded, and compared populations rather than individual replicates where several replicates shared a population. Public data only; no raw files are
 stored in this repository.
 
 ## Public data
