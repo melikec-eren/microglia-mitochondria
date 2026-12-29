@@ -18,5 +18,8 @@ What programmes the mitochondria of microglia: cell identity, time of day, or di
 
 Raw data are not stored here.
 
+**Status:** in progress. For the Sall1 dataset, data loading, quality control and a first mitochondrial pathway test are complete. OXPHOS genes shift downward in the enhancer-knockout samples relative to all other genes; statistics and the remaining pathways are still being checked.
+
 ## Author
 Melike Cansel Eren, ORCID: https://orcid.org/0000-0001-8629-6145
+
