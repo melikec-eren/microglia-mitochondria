@@ -2,9 +2,9 @@
 
 What programmes the mitochondria of microglia: cell identity, time of day, or disease?
 
-**Status:** both questions have been taken end to end. Identity gave a negative result,
-reported in part one. Time of day gave a positive one, reported in part two, and it is
-tested against two independent atlases in part three.
+**Status:** three questions, taken end to end. Identity gave a negative result, time of day a
+positive one tested against two independent atlases, and niche a positive one tested against
+three independent datasets.
 
 ## Contents
 
@@ -185,6 +185,60 @@ window varies between tissues and does not sit at a fixed distance from the cloc
 ---
 
 ## Method
+## Part four: does the niche set the mitochondrial budget?
+
+Part one asked whether losing microglial identity changes the mitochondria, and found that
+it does not. This part asks the converse: cells of the same lineage that keep their identity
+but live in different places. Microglia sit in the parenchyma behind the blood-brain barrier;
+border-associated macrophages line the meninges, the perivascular spaces and the choroid
+plexus; other tissue macrophages sit in the peritoneum, liver, lung and spleen.
+
+**First dataset** (GSE128781, Van Hove et al. 2019): bulk RNA-seq of five sorted populations,
+four replicates each. Identities were confirmed from markers before any test: microglia carry
+*Sall1* at 8.4 and *P2ry12* at 12.3 with border markers near zero, while perivascular
+macrophages carry *Pf4* at 10.0 and *Lyve1* at 6.0 with *Sall1* at zero.
+
+Forty-five of 52 pathways differ between populations, almost all in the same order:
+perivascular macrophages highest, microglia lowest. Part of that is a global shift, since the
+whole MitoCarta set runs from -0.42 in microglia to +0.63 in perivascular macrophages. Testing
+each pathway against the rest of MitoCarta, with its own genes excluded, leaves 42 of 52 still
+differing, so the populations differ in how they allocate the budget and not only in its size.
+
+**Second dataset** (GSE194432, Masuda et al. 2022, an independent laboratory): 45 samples
+across development. The perivascular arm turned out to be uninformative rather than negative:
+those samples carry a substantial microglial signature (*Sall1* 4.7, *P2ry12* 10.5, against 0.0
+and 3.8 in the first dataset), so the contrast against microglia is attenuated by whatever
+produces it. The microglia and meningeal populations are clean in both datasets, and that
+contrast was used instead, pooling the two adult timepoints with timepoint in the model.
+
+**Third dataset** (GSE122108, ImmGen): 412 samples across fourteen organs. Here the comparison
+widens from brain borders to tissue macrophages at large: three microglial populations against
+fourteen resting macrophage populations of the peritoneum, liver, lung and spleen, compared at
+the level of populations rather than replicates. Three predictions made in advance from the
+first two datasets were tested. Antioxidant and glutathione metabolism, detoxification and
+xenobiotic metabolism are all lower in microglia, each with complete separation of the three
+microglial populations from all fourteen others (p = 0.003, the smallest value this test can
+return; q = 0.012). A fourth prediction, autophagy, failed.
+
+![Mitochondrial budget across three datasets](microglia_niche.png)
+
+**What holds across all three.** Every pathway tested points the same way in all three
+datasets. Microglia spend relatively less on oxidative phosphorylation, the TCA cycle and
+antioxidant and detoxification capacity, and relatively more on mitochondrial RNA processing,
+ribosome assembly, translation factors and proteases. The size of the difference tracks how
+far the comparison population sits from microglia: meningeal macrophages give the smallest
+differences, all border macrophages together an intermediate one, and peripheral tissue
+macrophages the largest.
+
+**Limitations.** The eleven pathways are not independent of one another: complex V subunits sit
+inside complex V, which sits inside the OXPHOS subunits, and the two RNA-processing sets
+overlap. The agreement is better counted as three independent groups, respiratory chain,
+antioxidant and detoxification, and mitochondrial RNA and protein turnover, each consistent
+across three datasets. In the third dataset the three microglial populations come from one
+pipeline and are not three independent observations. All scores are relative within MitoCarta
+and say nothing about mitochondrial mass.
+
+---
 
 Counts were converted to counts per million, log2 transformed and filtered to genes
 measured in a quarter of samples or more. Pathways come from MitoCarta 3.0 (mouse).
@@ -211,6 +265,12 @@ stored in this repository.
 - Baboon diurnal transcriptome atlas: GEO
   [GSE98965](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98965)
 - MitoCarta 3.0, Broad Institute
+- - Brain macrophage populations, bulk RNA-seq: GEO
+  [GSE128781](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128781)
+- CNS macrophage development: GEO
+  [GSE194432](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194432)
+- ImmGen mononuclear phagocytes: GEO
+  [GSE122108](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122108)
 
 ## Author
 
