@@ -161,6 +161,49 @@ raw files are stored in this repository.
 - Glial circadian atlas: GEO
   [GSE261698](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261698)
 - MitoCarta 3.0, Broad Institute
+---
+
+## Part three: does it hold outside this dataset?
+
+The finding above rests on one experiment from one laboratory. Two independent circadian
+atlases were analysed with the same code to test it.
+
+**Twelve mouse organs, sampled every two hours** (GSE54650, Zhang et al. 2014, microarray).
+*Dbp* peaks between 8.4 and 10.3 hours in all twelve organs, a concentration of 0.99 across
+tissues, which validates the pipeline on an independent platform. OXPHOS clusters in eight
+of the twelve (permutation p = 0.001), with within-tissue concentrations between 0.43 and
+0.74. Its phase, however, is not fixed: adrenal 3.0, aorta 3.9, muscle 5.8, brown fat 6.1
+and hypothalamus 7.4 hours, against heart 16.6, liver 19.4 and white fat 20.2. Across those
+eight tissues the concentration is 0.29 and is indistinguishable from uniform (p = 0.53).
+The clock reads the same hour in every organ; the mitochondrial programme does not.
+
+Two of the four tissues where OXPHOS fails to cluster are brainstem and cerebellum. That
+matches the bulk brain result in part two: where several cell types with different phases
+are mixed, the pattern is averaged away. The interval measured in microglia, about three
+hours ahead of *Dbp*, falls inside the range of the first group.
+
+**Sixty-four baboon tissues, sampled every two hours** (GSE98965, Mure et al. 2018).
+OXPHOS clusters in 39 of the 60 tissues analysed, several of them tightly (0.88 in one,
+0.87 in another), the suprachiasmatic nucleus among them. The phenomenon is therefore not
+confined to one species, one platform or one laboratory.
+
+Here the tissues agree with one another more than in the mouse: concentration 0.52 across
+the clustered tissues, p < 0.001, with 31 of 39 falling between hours 1 and 11. The
+tissue-to-tissue spread seen in the mouse is weaker in the baboon, so that observation
+should not be generalised.
+
+The direction also differs. In the mouse OXPHOS usually precedes *Dbp* by two to six hours;
+in the baboon it usually follows *DBP* by three to four. The mouse is nocturnal and the
+baboon diurnal, and in the baboon the window in which OXPHOS falls corresponds to the active
+phase, as it does for the mouse liver, heart and white fat. Timing set by the activity and
+feeding phase rather than by a fixed offset from the clock would account for this, but two
+datasets differing in species, platform and lighting cannot establish it.
+
+**What stands.** Respiratory chain transcripts oscillate together within a narrow window of
+the day across mammalian tissues. This holds in two independent datasets, two species and
+two measurement platforms. It is present in isolated microglia and astrocytes and is lost in
+mixed brain tissue, where cell types of differing phase cancel one another. The hour of the
+window varies between tissues and does not sit at a fixed distance from the clock output.
 
 ## Author
 
