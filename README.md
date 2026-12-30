@@ -1,5 +1,7 @@
 # Microglia and mitochondria
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25789218.svg)](https://doi.org/10.5281/zenodo.25789218)
+
 What programmes the mitochondria of microglia: cell identity, time of day, or disease?
 
 **Status:** three questions, taken end to end. Identity gave a negative result, time of day a
