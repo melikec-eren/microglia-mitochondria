@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below."
+title: "Microglial mitochondria across the day, and across the niche"
+abstract: >
+  Tests whether microglia run their mitochondria on a daily schedule, and whether the
+  mitochondrial programme differs between microglia and the macrophages of the
+  surrounding niche. Includes a negative result on Sall1 enhancer deletion that did not
+  replicate.
+type: software
+authors:
+  - family-names: Eren
+    given-names: Melike Cansel
+    orcid: "https://orcid.org/0000-0001-8629-6145"
+repository-code: "https://github.com/melikec-eren/microglia-mitochondria"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-30"
+keywords:
+  - microglia
+  - mitochondria
+  - circadian
+  - cosinor
+  - neuroimmunometabolism
