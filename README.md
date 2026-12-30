@@ -253,6 +253,10 @@ uniformity (Rayleigh) and against size-matched random gene sets drawn from the s
 Cross-group phase comparisons were paired gene by gene.Part four scored each pathway against the rest of MitoCarta with its own genes excluded, and compared populations rather than individual replicates where several replicates shared a population. Public data only; no raw files are
 stored in this repository.
 
+## Code
+
+The scoring, the nulls and the power calculations come from [mitoscore](https://github.com/melikec-eren/mitoscore), a small tested package pulled out of this work.
+
 ## Public data
 
 - Sall1 enhancer knockout and Smad4 conditional knockout microglia: GEO
